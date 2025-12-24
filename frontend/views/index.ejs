@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI連絡文章ジェネレーター - Watsonx</title>
+    <link rel="stylesheet" href="/css/style.css" type="text/css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 AI連絡文章ジェネレーター</h1>
+            <p>Watsonx APIを使用してビジネス文章を自動生成</p>
+        </div>
+
+        <!-- チャット表示エリア -->
+        <div class="chat-container" id="chatContainer">
+            <div class="empty-state">
+                💬 相談内容を入力して、AI文章生成を開始してください<br>
+                例：「遅刻連絡」「休暇申請」「会議資料送付」など
+            </div>
+        </div>
+
+        <!-- ローディング表示 -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            AIが文章を生成中です...
+        </div>
+
+        <!-- 入力セクション -->
+        <div class="input-section">
+            <div class="input-group">
+                <textarea 
+                    id="messageInput" 
+                    class="input-field" 
+                    placeholder="相談内容を入力してください（例：遅刻連絡、休暇申請など）"
+                    rows="1"
+                ></textarea>
+                <button id="sendButton" class="send-button">送信</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        const BACKEND_API_URL = "<%= BACKEND_API_URL %>";
+    </script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
